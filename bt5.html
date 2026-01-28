@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let bookName = prompt("Nhập tên sách");
+        let publish = Number(prompt("Năm xuất bản"));
+        console.log("Tên sách: ", bookName);
+        console.log("Năm xuất bản: ", publish);
+        let year = new Date().getFullYear();
+        let bookAge = year - publish;
+        console.log("Tuổi của sách: ", bookAge);
+        
+    </script>
+</body>
+</html>

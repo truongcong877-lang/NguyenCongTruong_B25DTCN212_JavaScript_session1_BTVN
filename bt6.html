@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let bookName = prompt("Nhập tên sách");
+        let numericalOrder = Number(prompt("Số thứ tự sách trong thư viện"));
+        bookName = bookName.toUpperCase();
+        let bookID = `LIB-${bookName}-${numericalOrder}`;
+        console.log("Tên sách: ", bookName);
+        console.log("ID: ", bookID);
+    </script>
+</body>
+</html>
